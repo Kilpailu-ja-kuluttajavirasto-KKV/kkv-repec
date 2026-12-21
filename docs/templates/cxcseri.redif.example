@@ -1,0 +1,8 @@
+Template-Type: ReDIF-Series 1.0
+Name: [approved series name]
+Provider-Name: Finnish Competition and Consumer Authority
+Provider-Homepage: [official KKV homepage URL]
+Maintainer-Name: [maintainer name]
+Maintainer-Email: [maintainer email]
+Type: [approved ReDIF type, such as ReDIF-Paper]
+Handle: RePEc:cxc:[six-character-series-code]
