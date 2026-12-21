@@ -1,8 +1,8 @@
 # KKV RePEc archive
 
-This repository contains the GitHub Pages source for KKV's RePEc archive. Pages should publish from the default branch's `/docs` folder. The archive code `cxc` is the working assumption.
+This repository contains the GitHub Pages source for KKV's RePEc archive. The public site is [here](https://kilpailu-ja-kuluttajavirasto-kkv.github.io/kkv-repec/) and publishes from `main`'s `/docs` folder. The archive code `cxc` is the working assumption.
 
-**Status:** setup scaffold only—not ready for RePEc harvesting. The example templates contain placeholders; no approved KKV records are included. Do not submit the archive to RePEc until its real records are complete and validated.
+**Status:** the site is live, but the scaffold is not ready for RePEc harvesting. The example templates contain placeholders; no approved KKV records are included. Do not submit the archive to RePEc until its real records are complete and validated. The provisional archive path is [here](https://kilpailu-ja-kuluttajavirasto-kkv.github.io/kkv-repec/RePEc/cxc/).
 
 ## Maintain the archive
 
