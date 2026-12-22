@@ -1,0 +1,14 @@
+Template-Type: ReDIF-Paper 1.0
+Title: Complementary Bidding and Cartel Detection: Evidence From Nordic Asphalt Markets
+Author-Name: Riku Buri
+Author-Name: Aapo Aaltio
+Author-Name: Antto Jokelainen
+Author-Name: Johan Lundberg
+Abstract: A key challenge in cartel enforcement is identifying collusive agreements. We study two major Nordic procurement cartels that operated in the asphalt paving market. We find evidence that during the cartel period bids were clustered and the winning bid was isolated. We implement two cartel detection methods that exploit variation in the distribution of bids. The method developed by Clark et al. (forthcoming) correctly rejects competitive bidding for the cartel period in both markets. The method suggested by Huber and Imhof (2019) achieves a high prediction rate in one of the markets but not in the market where the cartel had a more modest impact on bid distribution. Our results suggest that statistical screening methods with low data requirements can be useful for competition authorities in detecting agreements.
+Creation-Date: 2023-01
+Number: 1/2023
+Publication-Status: Published in International Journal of Industrial Organization, 2025
+DOI: 10.1016/j.ijindorg.2024.103129
+File-URL: https://www.kkv.fi/uploads/sites/2/2023-01-working-papers-detecting-collusion-from-nordic-procurement-auctions.pdf
+File-Format: application/pdf
+Handle: RePEc:cxc:wpaper:2023-01

@@ -1,0 +1,10 @@
+Template-Type: ReDIF-Series 1.0
+Name: Working Papers
+Description: First versions of publications intended for academic peer review.
+Provider-Name: Finnish Competition and Consumer Authority
+Provider-Homepage: https://www.kkv.fi/en/
+Maintainer-Name: Jan Jääskeläinen
+Maintainer-Email: jan.jaaskelainen@kkv.fi
+Type: ReDIF-Paper
+ISSN: 2954-1859
+Handle: RePEc:cxc:wpaper
