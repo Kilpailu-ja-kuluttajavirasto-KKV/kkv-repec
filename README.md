@@ -2,7 +2,7 @@
 
 This repository contains the GitHub Pages source for KKV's RePEc archive. The public site is [here](https://kilpailu-ja-kuluttajavirasto-kkv.github.io/kkv-repec/) and publishes from `main`'s `/docs` folder. KKV has approved the archive handle `RePEc:cxc` and the Working Papers series handle `RePEc:cxc:wpaper`.
 
-**Status:** the archive, Working Papers series, and 15 item records are prepared locally. All 17 `.redif` records passed RePEc’s syntax checker using pasted template text; the new files are not yet pushed, so the live Pages site has not been checked for public access. Do not request RePEc activation until the changes are published and their public URLs are verified. The provisional archive path is [here](https://kilpailu-ja-kuluttajavirasto-kkv.github.io/kkv-repec/RePEc/cxc/).
+**Status:** the archive, Working Papers series, and 15 item records are published on Pages. All 17 `.redif` records passed RePEc’s syntax checker by public URL; archive and series index links and all 15 PDF links return HTTP 200. The archive has not yet been submitted to RePEc for activation. The provisional archive path is [here](https://kilpailu-ja-kuluttajavirasto-kkv.github.io/kkv-repec/RePEc/cxc/).
 
 ## Maintain the archive
 
